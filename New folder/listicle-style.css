@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Quantum computers listicle
+   Fonts: 'Roboto Slab' (headings), 'Source Sans Pro' (body text)
+   ========================================================================== */
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 18px;
+  color: rgb(51, 51, 51);
+}
+
+/* Headings share one typeface */
+.page-title,
+.item-heading {
+  font-family: 'Roboto Slab', serif;
+  font-size: 36px;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: #42b4d6;
+  text-decoration: none;
+  font-weight: normal;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Header ---------- */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+  /* Semi-transparent overlay on top of the header image */
+  background-image: linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)),
+                    url(../images/header.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
+}
+
+.page-title {
+  max-width: 780px;
+  margin: 0;
+  padding: 0 20px;
+  font-weight: normal;
+  color: white;
+  text-align: center;
+}
+
+/* ---------- Profile ---------- */
+.profile {
+  position: relative;
+  margin-top: -50px;           /* Image overlaps the header by half its size */
+  text-align: center;
+}
+
+.profile-image {
+  display: block;
+  width: 100px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid white;
+  border-radius: 100%;
+}
+
+.profile-text {
+  display: inline-block;
+  padding: 0 40px 10px;        /* 10px between the text and the gray line */
+  line-height: 24px;
+  border-bottom: 2px solid #e6e6e6;
+}
+
+.profile-text p {
+  margin: 0;
+}
+
+.author {
+  font-weight: bold;
+}
+
+.last-updated {
+  font-style: italic;
+}
+
+/* ---------- Listicle body ---------- */
+.listicle {
+  width: 66.67%;
+  margin: 60px auto 0;
+}
+
+.item {
+  margin-bottom: 120px;
+}
+
+.item-heading {
+  position: relative;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* The number hangs in the 40px gutter to the left of the content */
+.item-number {
+  position: absolute;
+  left: -40px;
+  color: rgba(0, 0, 0, 0.25);
+}
+
+.item p {
+  margin: 20px 0;
+  line-height: 32px;
+}
+
+.item-address {
+  display: block;
+}
+
+.item-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 700px) {
+  .page-title,
+  .item-heading {
+    font-size: 28px;
+  }
+
+  .listicle {
+    width: 78%;
+  }
+}
